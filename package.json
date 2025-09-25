@@ -1,10 +1,10 @@
 {
-  "name": "backend",
+  "name": "mooja-server",
   "version": "1.0.0",
   "description": "NestJS backend for Mooja app",
   "author": "",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "AGPL-3.0",
   "prisma": {
     "seed": "ts-node prisma/seed.ts"
   },

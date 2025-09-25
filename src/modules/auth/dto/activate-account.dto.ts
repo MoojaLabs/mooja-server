@@ -4,7 +4,7 @@ import { ApiProperty } from '@nestjs/swagger';
 export class ActivateAccountDto {
   @ApiProperty({
     description: 'The invite code to activate the account',
-    example: 'MOOJA-A1B2-C3D4',
+    example: 'ACTIVE12',
   })
   @IsNotEmpty()
   @IsString()

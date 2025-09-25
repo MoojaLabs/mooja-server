@@ -136,7 +136,7 @@ async function main() {
   // Active invite code
   const activeInvite = await prisma.inviteCode.create({
     data: {
-      code: 'MOOJA-2024-DEMO',
+      code: 'DEMO1234',
       isUsed: false,
       expiresAt: new Date(currentDate.getTime() + ONE_WEEK_MS), // Expires in 1 week
       sentTo: '@new_org_demo',
@@ -146,7 +146,7 @@ async function main() {
   // Expired invite code
   const expiredInvite = await prisma.inviteCode.create({
     data: {
-      code: 'MOOJA-2024-EXPIRED',
+      code: 'EXPIRED1',
       isUsed: false,
       expiresAt: new Date(currentDate.getTime() - ONE_DAY_MS), // Expired yesterday
       sentTo: '@expired_org',
@@ -156,7 +156,7 @@ async function main() {
   // Used invite code
   const usedInvite = await prisma.inviteCode.create({
     data: {
-      code: 'MOOJA-2024-USED',
+      code: 'USED1234',
       isUsed: true,
       expiresAt: new Date(currentDate.getTime() + ONE_WEEK_MS),
       sentTo: '@test_org',
@@ -177,7 +177,7 @@ async function main() {
   console.log('Username: test_org');
   console.log('Password: testpassword123');
   console.log('\n🎟️  Test invite code:');
-  console.log('Code: MOOJA-2024-DEMO (active, not used)');
+  console.log('Code: DEMO1234 (active, not used)');
 }
 
 main()

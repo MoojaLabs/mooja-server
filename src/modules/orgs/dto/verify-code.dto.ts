@@ -12,7 +12,7 @@ export class VerifyCodeDto {
 
   @ApiProperty({
     description: 'Invite code received for verification',
-    example: 'INVITE123',
+    example: 'VERIFY12',
   })
   @IsString()
   @IsNotEmpty()

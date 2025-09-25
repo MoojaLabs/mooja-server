@@ -4,7 +4,7 @@ import { ApiProperty } from '@nestjs/swagger';
 export class VerifyInviteCodeDto {
   @ApiProperty({
     description: 'The invite code to verify the organization',
-    example: 'MOOJA-2024-DEMO'
+    example: 'DEMO1234'
   })
   @IsString()
   @IsNotEmpty()
